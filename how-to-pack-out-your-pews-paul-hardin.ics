@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendar Button Builder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:howtopackoutyourpews20260508T230000Z@calendar
+DTSTAMP:20260501T000000Z
+STATUS:CONFIRMED
+SEQUENCE:0
+DTSTART:20260508T230000Z
+DTEND:20260509T010000Z
+SUMMARY:“How To Pack Out Your Pews” - Workshop with Paul Hardin
+LOCATION:https://us06web.zoom.us/j/87269312318?pwd=9ZGooqhQyKx3BlvWLHvLm2dSYOt8Ij.1
+DESCRIPTION:Join Bishop Paul Hardin (Founder of Dominion Church International) for a Live Church Growth Workshop for 2026\n\nOFFICIAL INVITE: CHURCH GROWTH LIVE WORKSHOP\nHosted by: Paul Hardin\nAction required:\n• Accept this calendar invite\n• Mark yourself as GOING\n\nEvent time: Friday, May 8, 2026, 6:00 PM–8:00 PM Houston time (CDT, UTC-5)\nMeeting link: https://us06web.zoom.us/j/87269312318?pwd=9ZGooqhQyKx3BlvWLHvLm2dSYOt8Ij.1
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Event reminder
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:Event reminder
+END:VALARM
+END:VEVENT
+END:VCALENDAR
